@@ -1,82 +1,107 @@
-{% assign publication_posts = site.posts | contains: 'categories', 'publications' %}
-<div class="research-section py-5" id="research">
+<section class="research-section py-5" id="research">
     <div class="container">
-        <div class="card shadow rounded p-4">
-            <h2 class="section-title">Research</h2>
-            <img src="images/research-webpage.png" alt="Research Image" class="research-image mb-4" width="2667" height="1500">
+        <h2 class="section-title">Research</h2>
+        <div class="research-lead">
+            <p><strong>For the past ten years, I have worked on one question: how do you learn about things you cannot measure directly?</strong></p>
+            <p>How a virus behaves inside a community of bacteria, how a protein stretches, where a sound is coming from. I build the mathematics, algorithms and experiments that recover these hidden answers from noisy data. The work has taken me through laboratories in India, Canada and the United States, and from physics to biology and artificial intelligence.</p>
+        </div>
 
-            <!-- Tabs Navigation -->
-            <ul class="nav nav-pills flex-wrap mb-3" id="research-tabs" role="tablist">
-                <li class="nav-item" role="presentation">
-                    <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#topic1" type="button" role="tab">Bayesian Inference &amp; Inverse Problems</button>
-                </li>
-                <li class="nav-item" role="presentation">
-                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#topic2" type="button" role="tab">Computer Vision &amp; Behavioral AI</button>
-                </li>
-                <li class="nav-item" role="presentation">
-                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#topic3" type="button" role="tab">Scientific ML &amp; Forecasting</button>
-                </li>
-                <li class="nav-item" role="presentation">
-                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#topic4" type="button" role="tab">Stochastic Processes &amp; Statistical Physics</button>
-                </li>
-                <li class="nav-item" role="presentation">
-                    <button class="nav-link" data-bs-toggle="pill" data-bs-target="#topic5" type="button" role="tab">Optimal Control &amp; Signal Processing</button>
-                </li>
-            </ul>
+        <article class="research-story">
+            <figure>
+                <img src="images/research/thesis-defense.jpg" width="1000" height="711" loading="lazy" alt="Raunak Dey beside the title slide of a Ph.D. thesis defense">
+                <figcaption>Defending my Ph.D. thesis on this work at the University of Maryland, 1 December 2026.</figcaption>
+            </figure>
+            <div>
+                <h3>Why viruses do not wipe out the bacteria they infect</h3>
+                <p>Viruses that infect bacteria, called phages, live alongside their hosts everywhere, from oceans to the human body. Models built from one virus and one bacterium at a time predict that the bacteria should quickly collapse. We grew five marine bacteria together with five phages, and every bacterial strain survived.</p>
+                <p>Combining those experiments with Bayesian models, we found two reasons. Infection weakens when viruses become crowded, and viruses behave differently in a community than they do in pairs. Both effects help the whole community coexist.</p>
+                <ul class="research-proof">
+                    <li>Ph.D. thesis: <em>Inverse Modeling of Coexistence and Collapse for Viruses and their Microbial Hosts</em></li>
+                    <li>First-author paper: <a href="https://academic.oup.com/ismej/article/20/1/wrag041/8526250" target="_blank" rel="noopener">The ISME Journal, 2026</a></li>
+                    <li>First-author guide to the method: <a href="https://doi.org/10.1099/mic.0.001739" target="_blank" rel="noopener">Microbiology, 2026</a>, with a <a href="https://b2-bayesian-for-biology.github.io/MCMCwithODEs_primer/" target="_blank" rel="noopener">free online tutorial</a></li>
+                </ul>
+                <p class="research-methods">Bayesian inference, MCMC, differential equations, PyMC</p>
+            </div>
+        </article>
 
-            <!-- Tabs Content -->
-            <div class="tab-content text-justify">
+        <article class="research-story">
+            <figure>
+                <img src="images/research/animal-behavior.jpg" width="768" height="710" loading="lazy" alt="Raunak Dey kneeling beside a happy golden retriever">
+                <figcaption>With a four-legged friend.</figcaption>
+            </figure>
+            <div>
+                <h3>Teaching AI to understand animal behavior</h3>
+                <p>Animals cannot tell us how they feel, but their behavior can show it. Reading that behavior from video by eye takes a great deal of time.</p>
+                <p>As an AI R&amp;D intern at Elanco Animal Health, I worked on computer-vision methods that recognize behavior in video, in support of pharmaceutical research. They pair large AI models that can interpret images with probabilistic models that add prior knowledge and keep the results consistent over time.</p>
+                <p>I am now returning to Elanco as an AI Scientist.</p>
+                <p class="research-methods">Computer vision, multimodal foundation models, Bayesian modeling</p>
+            </div>
+        </article>
 
-                <!-- TAB 1: Bayesian Inference & Inverse Problems -->
-                <div class="tab-pane fade show active" id="topic1" role="tabpanel">
-                    <p>A common thread runs through much of my work: recovering hidden structure from indirect, noisy observations — parameters, states, interaction networks, and traits that cannot be measured directly but must be inferred. I approach these as <strong>inverse problems</strong>, solved with Bayesian and probabilistic methods that return full posterior distributions rather than point estimates, making uncertainty explicit.</p>
+        <article class="research-story">
+            <figure>
+                <img src="images/research/lamin.jpg" width="650" height="272" loading="lazy" alt="Two fluorescence images of lamin A in a cell nucleus. The normal protein forms a smooth ring and the mutant forms broken clumps.">
+                <figcaption>Lamin A around the cell nucleus: normal protein (left) and a mutant linked to heart disease (right).</figcaption>
+            </figure>
+            <div>
+                <h3>Using laser light to test a protein linked to heart disease</h3>
+                <p>Lamin A gives the cell nucleus its strength. A single mutation in it can cause heart disease. We held a microscopic bead in a laser beam, moved it back and forth inside the protein, and measured how the normal and mutant versions stretch and flow. The mutant was measurably different.</p>
+                <p>I designed control algorithms for this kind of measurement. They cover a 100,000-fold range of frequencies in a single run, where earlier active methods managed only a narrow band. The system is now patented.</p>
+                <ul class="research-proof">
+                    <li>Papers: <a href="https://doi.org/10.1039/D1SM00293G" target="_blank" rel="noopener">Soft Matter, 2021</a> and <a href="https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.6.123301" target="_blank" rel="noopener">Physical Review Fluids, 2021</a></li>
+                    <li>Patent: <a href="https://iprsearch.ipindia.gov.in/RQStatus/PatentCertificatePDF.aspx?AppNo=MjAyMjMxMDMwNTk0&amp;FullPath=LVBhdGVudENlcnRpZmljYXRlMjQtMDUtMjAyNC5wZGY=" target="_blank" rel="noopener">Indian Patent No. 539208, 2024</a></li>
+                </ul>
+                <p class="research-methods">Optical tweezers, optimal control, signal processing</p>
+            </div>
+        </article>
 
-                    <p><strong>Inference of microbial interaction traits and networks:</strong> In natural ecosystems, multiple phage species coexist with their bacterial hosts in ways that are difficult to observe directly. Starting from population dynamics time series, I build hierarchical Bayesian models — using PyMC and HMC/NUTS samplers — to recover latent infection traits, interaction network structure, and trait distributions across microbial communities. A key finding is that pairwise interaction measurements systematically underestimate community-level dynamics: higher-order interactions emerge at scale, enabling coexistence that pairwise models cannot explain. This is the subject of my first-author paper in <em>The ISME Journal</em> (2026). A companion primer on Bayesian learning of microbial traits from time series is published in <em>Microbiology</em> (2026).</p>
+        <article class="research-story">
+            <figure>
+                <img src="images/research/trapped-bead.jpg" width="800" height="595" loading="lazy" alt="Microscope image of a 3 micrometre bead held 5 micrometres from a 21 micrometre bubble">
+                <figcaption>A bead 3 micrometres wide, held by laser light beside a microscopic bubble.</figcaption>
+            </figure>
+            <div>
+                <h3>Finding order, and secure random numbers, in a jittering particle</h3>
+                <p>A tiny particle in water never stops jittering. We trapped one with a laser, pushed it out of balance, and showed that the energy it exchanges follows the arcsine laws, a classic result in probability theory. We also found that, in any limited measurement, below-average results are more likely than above-average ones.</p>
+                <p>I then turned the same motion into a source of true random numbers, which encryption depends on and ordinary computer programs can only imitate.</p>
+                <ul class="research-proof">
+                    <li>First-author papers: <a href="https://journals.aps.org/pre/pdf/10.1103/PhysRevE.106.054113" target="_blank" rel="noopener">Physical Review E, 2022</a> and <a href="https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2020.576948" target="_blank" rel="noopener">Frontiers in Physics, 2021</a></li>
+                    <li>Co-authored paper: <a href="https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.4.043067" target="_blank" rel="noopener">Physical Review Research, 2022</a></li>
+                    <li>In the press: <a href="https://researchmatters.in/news/natural-process-may-hold-clue-secure-encryption-communications" target="_blank" rel="noopener">Research Matters</a></li>
+                </ul>
+                <p class="research-methods">Statistical physics, stochastic processes, machine learning</p>
+            </div>
+        </article>
 
-                    <p><strong>Phage therapy and treatment optimization:</strong> Phages can be used to treat antibiotic-resistant bacterial infections. Using pharmacokinetic/pharmacodynamic (PK/PD) models and hollow-fiber infection model (HFIM) data, I apply Bayesian inference to estimate latent treatment parameters across 12 clinical datasets — informing questions like: when is combination phage-antibiotic therapy better than monotherapy, and what dosing schedule is optimal?</p>
-
-                    <p><strong>Sequential Bayesian source localization:</strong> In a search-and-rescue setting, a mobile drone must localize an acoustic emitter using only phase-difference-of-arrival measurements. I designed an optimal sequential Bayesian decision framework: at each step, the drone updates a spatial posterior and computes the information-maximizing next position. Counterintuitively, moving directly toward the estimated source is not optimal — the framework discovers better exploration-exploitation strategies.</p>
-                </div>
-
-                <!-- TAB 2: Computer Vision & Behavioral AI -->
-                <div class="tab-pane fade" id="topic2" role="tabpanel">
-                    <p>As an AI R&amp;D intern at <strong>Elanco Animal Health</strong>, I worked on computer-vision methods for understanding animal behavior from video, in support of pharmaceutical research. The work combined multimodal foundation models with probabilistic modeling, so that predictions draw on prior knowledge and stay consistent over time.</p>
-
-                    <p>This is the same inverse-problem instinct as my phage and drone work: injecting structure the way a Bayesian would, rather than relying on the model alone.</p>
-                </div>
-
-                <!-- TAB 3: Scientific ML & Forecasting -->
-                <div class="tab-pane fade" id="topic3" role="tabpanel">
-                    <p><strong>LLM and foundation-model time-series forecasting:</strong> Large language models trained on token sequences can, in principle, forecast numerical time series by treating numbers as tokens and next-token prediction as next-step forecasting. I investigated how well zero-shot and few-shot LLM forecasting works on chaotic and stochastic dynamical systems — probing fundamental limits of predictability. A novel <strong>aggregated tokenization scheme</strong> improved forecasting accuracy significantly over standard baselines; LoRA adapters fine-tuned across GPT-4, LLaMA-2, and Mistral further improved task-specific performance while halving training time on HPC clusters. I also benchmarked zero/few-shot forecasting with time-series foundation models (TimesFM, Prophet) on these systems.</p>
-
-                    <p><strong>Network inference from population dynamics:</strong> Given observed abundance trajectories of interacting species, can we recover the underlying interaction network? I developed a multitask ML framework that jointly estimates interaction structure, mechanistic model parameters, and forecasting targets from population-dynamics data — without requiring direct observation of interactions. The framework couples differential-equation constraints with learned representations to regularize the inversion. Presented at NetSci-2024 and APS Global Summit 2025.</p>
-
-                    <p><strong>GPU-accelerated constrained optimization for microbiome networks:</strong> Predicting the dynamics of thousands of coupled microbial interaction networks requires solvers that scale. I designed and deployed a GPU-accelerated adaptive optimizer (TensorFlow/Adam) for large-scale constrained network time-series forecasting, achieving 5× better prediction across 10,000 interaction networks versus a CVXPY baseline.</p>
-
-                    <p><strong>Generative models for time series:</strong> VAE, GAN, and diffusion architectures can approximate underlying probability distributions from samples. For physics-derived dynamical systems with sparse or undersampled observations, I explored generative approaches for predictive extrapolation and uncertainty-aware synthesis of time series.</p>
-                </div>
-
-                <!-- TAB 4: Stochastic Processes & Statistical Physics -->
-                <div class="tab-pane fade" id="topic4" role="tabpanel">
-                    <p>Before applying probabilistic methods to biological and health problems, I spent several years studying stochastic processes at a fundamental level — building the theoretical and experimental foundations I now use in ML contexts.</p>
-
-                    <p><strong>Arcsine laws in nonequilibrium systems:</strong> In equilibrium statistical mechanics, the fraction of time a Brownian particle spends on one side of its starting point follows a striking distribution: the arcsine law. We experimentally verified that this result extends to <em>nonequilibrium</em> systems driven by active forces — and showed that the distribution of thermodynamic currents exhibits a non-monotonic skewness as a function of observation timescale that classical theory does not predict. Published in <em>Physical Review E</em> (2022, first author) and <em>Physical Review Research</em> (2022).</p>
-
-                    <p><strong>Random number extraction from stochastic trajectories:</strong> True random numbers are generated by physical processes, not algorithms. Using experimentally recorded Brownian trajectories from an optical trap, I developed ML-based extraction algorithms that pass all NIST statistical randomness tests — and showed that the entropy of the extracted bits improves asymptotically with sampling rate, connecting experimental physics to cryptographic-grade validation. Published in <em>Frontiers in Physics</em> (2021, first author) and presented at SPIE Photonics (2021, oral).</p>
-                </div>
-
-                <!-- TAB 5: Optimal Control & Signal Processing -->
-                <div class="tab-pane fade" id="topic5" role="tabpanel">
-                    <p>Early in my research career I designed algorithms for getting the most out of noisy physical measurement systems — a signal-processing and optimal-control problem that turned out to be excellent training for the Bayesian inference work that followed.</p>
-
-                    <p><strong>Optimal sensing in microrheology:</strong> In optical-tweezers experiments, a microscopic probe embedded in a complex fluid reveals the fluid's viscoelastic properties through its motion. The challenge is that useful signal only exists in a narrow linear-response regime, and noise limits broadband measurement. I designed optimal and feedback-control algorithms — including a multi-sinusoid modulation scheme — that maximize signal-to-noise across a 2 kHz bandwidth, improving measurement speed 20× over single-frequency methods. This work was applied to study the viscoelastic properties of mutated Lamin A (linked to cardiomyopathy) and resulted in an <strong>Indian patent (No. 539208, 2024)</strong>. Published in <em>Physical Review Fluids</em> (2021) and <em>Soft Matter</em> (2021).</p>
-
-                    <p><strong>Signal processing for radio astronomy:</strong> At NCRA (Giant Metrewave Radio Telescope, India), I built a frame-stacking pipeline to filter RFI-corrupted frames from pulsar observations, combining multi-telescope data and frame-to-frame comparison algorithms to recover clean signal from noisy integrations (99% corrupt-frame detection).</p>
-
-                    <p><strong>Microscopy and imaging systems:</strong> At the <a href="https://lilab.ok.ubc.ca/index.html">Li Lab (University of British Columbia)</a>, I built a custom dual-lens microscope with 3D motorized control via gaming joysticks and real-time contour-based particle tracking in MATLAB/LabVIEW. At the <a href="https://silva.chemistry.gatech.edu">Silva Lab (Georgia Tech)</a>, I worked on time-synchronized dual single-photon detection for quantum spectroscopy with entangled photon pairs.</p>
-                </div>
-
+        <h3 class="research-more-title">More projects</h3>
+        <div class="research-more">
+            <div>
+                <h4>Forecasting with language models</h4>
+                <p>A way to group measurements over time, so that large language models predict chaotic and random systems more accurately than standard baselines.</p>
+            </div>
+            <div>
+                <h4>Mapping who infects whom</h4>
+                <p>Machine learning that works out the hidden network between viruses and microbes from their population counts alone. Presented at NetSci 2024 and the APS Global Summit 2025.</p>
+                <p class="research-where">University of Maryland</p>
+            </div>
+            <div>
+                <h4>Treating resistant infections</h4>
+                <p>Bayesian models that help judge when combining phages with antibiotics works better than either one alone.</p>
+            </div>
+            <div>
+                <h4>Finding a hidden sound source</h4>
+                <p>A search strategy for rescue drones. At each step, the drone moves to where it will learn the most, which is often not straight toward its best guess.</p>
+            </div>
+            <div>
+                <h4>Cleaning signals from space</h4>
+                <p>A pipeline that removes radio interference from observations of pulsars, the rapidly spinning remains of dead stars. It caught 99% of corrupted frames.</p>
+                <p class="research-where">National Centre for Radio Astrophysics, India, 2018</p>
+            </div>
+            <div>
+                <h4>Building instruments</h4>
+                <p>A custom two-lens microscope that tracks particles live, at the <a href="https://lilab.ok.ubc.ca/index.html" target="_blank" rel="noopener">Li Lab</a>. Detectors that time pairs of entangled photons, at the <a href="https://silva.chemistry.gatech.edu" target="_blank" rel="noopener">Silva Lab</a>.</p>
+                <p class="research-where">University of British Columbia, 2019, and Georgia Tech</p>
             </div>
         </div>
     </div>
-</div>
+</section>
