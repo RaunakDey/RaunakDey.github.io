@@ -976,3 +976,6 @@ a.news-card:hover .news-title { color: #1772d0; }
   }
   .facts { display: grid; grid-template-columns: 1fr 1fr; justify-content: start; }
 }
+
+.institution-logos a { color: inherit; }
+.institution-logos a:hover { color: #1772d0; }
