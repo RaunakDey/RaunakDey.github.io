@@ -40,15 +40,9 @@
 
                 <!-- TAB 2: Computer Vision & Behavioral AI -->
                 <div class="tab-pane fade" id="topic2" role="tabpanel">
-                    <p>As an AI R&amp;D intern at <strong>Elanco Animal Health</strong>, I worked on a production computer-vision system to classify animal behavior from video for pharmaceutical efficacy studies — across many individuals, multiple cameras and scenes, and strongly imbalanced behavior classes.</p>
+                    <p>As an AI R&amp;D intern at <strong>Elanco Animal Health</strong>, I worked on computer-vision methods for understanding animal behavior from video, in support of pharmaceutical research. The work combined multimodal foundation models with probabilistic modeling, so that predictions draw on prior knowledge and stay consistent over time.</p>
 
-                    <p><strong>The core challenge</strong> is that raw video is high-dimensional, expensive, and noisy. The behavior labels come from human-annotated clinical protocols that are inconsistent in time format, duplicated, and misaligned with video timestamps. Before any model can run, the data must be made tractable and trustworthy.</p>
-
-                    <p><strong>Data engineering:</strong> I built an automated pipeline that cleans and time-aligns annotations — deduplicating records, normalizing date and time formats, merging behavior intervals, and matching labels to video frames using <strong>Gemini</strong> as a multimodal timestamp parser. Exploratory analysis then reduced the label space to most informative behaviors grounded in class frequency and clinical relevance.</p>
-
-                    <p><strong>Scalable vision pipeline:</strong> With ~1 TB of video, compute choices matter. A pilot sampling study determined the minimum frame rate and resolution that preserve behavioral signal — dramatically cutting storage and GPU cost. Segmentation then crops behavior-relevant regions per frame, reducing redundant background tokens before they reach the model.</p>
-
-                    <p><strong>Probabilistic modeling:</strong> Zero-shot baselines with multimodal foundation models (Gemini) produced weak results on this specialized domain. The approach I developed layers probabilistic structure on top of fine-tuned representations: <strong>location-conditioned priors</strong> (behaviors are not equally likely at all locations in the scene) and <strong>hidden Markov model / Viterbi decoding</strong> to enforce temporal consistency across frames. This is the same inverse-problem instinct as the phage and drone work — injecting structure the way a Bayesian would, rather than letting the model hallucinate transitions freely.</p>
+                    <p>This is the same inverse-problem instinct as my phage and drone work: injecting structure the way a Bayesian would, rather than relying on the model alone.</p>
                 </div>
 
                 <!-- TAB 3: Scientific ML & Forecasting -->
