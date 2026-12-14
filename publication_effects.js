@@ -90,3 +90,9 @@ $('button.copy-btn').click(function(){
         highlight();
     }
 })();
+
+// Phones: open and close the rest of a story
+$('.story-toggle').click(function () {
+    var open = $('#' + this.getAttribute('aria-controls')).toggleClass('is-open').hasClass('is-open');
+    $(this).attr('aria-expanded', open).text(open ? 'Show less' : 'Read more');
+});

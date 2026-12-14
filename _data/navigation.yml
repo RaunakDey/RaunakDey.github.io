@@ -38,7 +38,7 @@
   anchor: '#awards'
   highlight: false
 
-- name: Teaching
+- name: Contact
   link: /
-  anchor: '#teaching'
+  anchor: '#contact'
   highlight: false

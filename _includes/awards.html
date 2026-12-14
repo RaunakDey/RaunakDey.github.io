@@ -1,20 +1,14 @@
-{% assign publication_posts = site.posts | contains: 'categories', 'publications' %}
-
-
-
-<div id="awards" class="container py-5">
-  <h2 class="section-title">Awards & Honors</h2>
-  <div class="row g-4">
-    {% assign awards = site.data.awards %}
-    {% for award in awards %}
-    <div class="col-md-6 col-lg-4">
-      <div class="award-card h-100">
-        <div class="award-year">{{ award.year }}</div>
-        <h5 class="award-title">{{ award.title }}</h5>
-        <p class="award-organization">{{ award.org }}</p>
+<section class="section" id="awards">
+  <h2 class="section-title">Awards and honors</h2>
+  <ul class="rows">
+    {% for award in site.data.awards %}
+    <li>
+      <span class="rows-date">{{ award.year }}</span>
+      <div>
+        <h3>{{ award.title }}</h3>
+        <p>{{ award.org }}</p>
       </div>
-    </div>
+    </li>
     {% endfor %}
-  </div>
-</div>
-
+  </ul>
+</section>

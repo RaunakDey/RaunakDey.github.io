@@ -1,7 +1,9 @@
 {% assign publication_posts = site.categories.publications | default: site.posts %}
-<h2 class="section-title" id="publications">Selected papers and patent</h2>
+<section class="section" id="publications">
+<h2 class="section-title">Selected papers and patent</h2>
 {% for p in publication_posts %}{% if p.selected %}{% include publication.html post=p %}{% endif %}{% endfor %}
 <details class="more-publications">
   <summary>Show all other papers</summary>
 {% for p in publication_posts %}{% unless p.selected %}{% include publication.html post=p %}{% endunless %}{% endfor %}
 </details>
+</section>

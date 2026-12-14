@@ -1,5 +1,5 @@
-<section class="research-section py-5" id="research">
-    <div class="container">
+<section class="section" id="research">
+    <div>
         <h2 class="section-title">Work</h2>
         <div class="research-lead">
             <p>One question runs through everything here: how do you learn about something you cannot measure directly? My answer is quantitative modeling, most often Bayesian: mathematics, algorithms and sometimes experiments, built to find what the data alone cannot show.</p>
@@ -13,6 +13,8 @@
             <div>
                 <h3>Why viruses do not wipe out the bacteria they infect</h3>
                 <p>Viruses that infect bacteria, called phages, live alongside their hosts everywhere, from oceans to the human body. Models built from one virus and one bacterium at a time predict that the bacteria should quickly collapse. We grew five marine bacteria together with five phages, and every bacterial strain survived.</p>
+                <button type="button" class="story-toggle" aria-expanded="false" aria-controls="story-1">Read more</button>
+                <div class="story-more" id="story-1">
                 <p>Combining those experiments with Bayesian models, we found two reasons. Infection weakens when viruses become crowded, and viruses behave differently in a community than they do in pairs. Both effects help the whole community coexist.</p>
                 <p>This was my Ph.D. work at the <a href="https://umdphysics.umd.edu" target="_blank" rel="noopener">University of Maryland</a> and <a href="https://physics.gatech.edu" target="_blank" rel="noopener">Georgia Tech</a>, advised by <a href="https://biology.umd.edu/people/dr-joshua-weitz" target="_blank" rel="noopener">Prof. Joshua Weitz</a> and mentored by <a href="https://sjbeckett.github.io" target="_blank" rel="noopener">Dr. Stephen Beckett</a>.</p>
                 <ul class="research-proof">
@@ -21,6 +23,7 @@
                     <li>First-author guide to the method: <a href="https://doi.org/10.1099/mic.0.001739" target="_blank" rel="noopener">Microbiology, 2026</a>, with a <a href="https://b2-bayesian-for-biology.github.io/MCMCwithODEs_primer/" target="_blank" rel="noopener">free online tutorial</a></li>
                 </ul>
                 <p class="research-methods">Bayesian inference, MCMC, differential equations, PyMC</p>
+                </div>
             </div>
         </article>
 
@@ -46,12 +49,15 @@
             <div>
                 <h3>Using laser light to test a protein linked to heart disease</h3>
                 <p>Lamin A gives the cell nucleus its strength. A single mutation in it can cause heart disease. We held a microscopic bead in a laser beam, moved it back and forth inside the protein, and measured how the normal and mutant versions stretch and flow. The mutant was measurably different.</p>
+                <button type="button" class="story-toggle" aria-expanded="false" aria-controls="story-2">Read more</button>
+                <div class="story-more" id="story-2">
                 <p>I designed control algorithms for this kind of measurement. They cover a 100,000-fold range of frequencies in a single run, where earlier active methods managed only a narrow band. The system is now patented.</p>
                 <ul class="research-proof">
                     <li>Papers: <a href="https://doi.org/10.1039/D1SM00293G" target="_blank" rel="noopener">Soft Matter, 2021</a> and <a href="https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.6.123301" target="_blank" rel="noopener">Physical Review Fluids, 2021</a></li>
                     <li>Patent: <a href="https://iprsearch.ipindia.gov.in/RQStatus/PatentCertificatePDF.aspx?AppNo=MjAyMjMxMDMwNTk0&amp;FullPath=LVBhdGVudENlcnRpZmljYXRlMjQtMDUtMjAyNC5wZGY=" target="_blank" rel="noopener">Indian Patent No. 539208, 2024</a></li>
                 </ul>
                 <p class="research-methods">Optical tweezers, optimal control, signal processing</p>
+                </div>
             </div>
         </article>
 
@@ -63,6 +69,8 @@
             <div>
                 <h3>Finding order, and secure random numbers, in a jittering particle</h3>
                 <p>A tiny particle in water never stops jittering. We trapped one with a laser, pushed it out of balance, and showed that the energy it exchanges follows the arcsine laws, a classic result in probability theory. We also found that, in any limited measurement, below-average results are more likely than above-average ones.</p>
+                <button type="button" class="story-toggle" aria-expanded="false" aria-controls="story-3">Read more</button>
+                <div class="story-more" id="story-3">
                 <p>I then turned the same motion into a source of true random numbers, which encryption depends on and ordinary computer programs can only imitate.</p>
                 <ul class="research-proof">
                     <li>First-author papers: <a href="https://journals.aps.org/pre/pdf/10.1103/PhysRevE.106.054113" target="_blank" rel="noopener">Physical Review E, 2022</a> and <a href="https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2020.576948" target="_blank" rel="noopener">Frontiers in Physics, 2021</a></li>
@@ -70,11 +78,12 @@
                     <li>In the press: <a href="https://researchmatters.in/news/natural-process-may-hold-clue-secure-encryption-communications" target="_blank" rel="noopener">Research Matters</a></li>
                 </ul>
                 <p class="research-methods">Statistical physics, stochastic processes, machine learning</p>
+                </div>
             </div>
         </article>
 
         <h3 class="research-more-title">More projects</h3>
-        <div class="research-more">
+        <div class="research-more swipe">
             <div>
                 <h4>Forecasting with language models</h4>
                 <p>A way to group measurements over time, so that large language models predict chaotic and random systems more accurately than standard baselines.</p>
