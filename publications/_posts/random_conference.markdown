@@ -10,4 +10,4 @@ links:
   Presentation+Paper: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11798/117980F/Random-number-extraction-from-optically-trapped-Brownian-oscillator-using-an/10.1117/12.2596502.short
   code: https://github.com/RaunakDey/Time-series-iterative-
 ---
-An iterative ML based algorithm to extract random numbers from dampled driven processes. Demonstrated through Ornstein-Uhlenbeck process in an arbritray potential.
+An iterative ML based algorithm to extract random numbers from damped driven processes. Demonstrated through Ornstein-Uhlenbeck process in an arbitrary potential.

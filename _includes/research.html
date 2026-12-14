@@ -3,7 +3,7 @@
     <div class="container">
         <div class="card shadow rounded p-4">
             <h2 class="section-title">Research</h2>
-            <img src="images/research-webpage.png" alt="Research Image" class="research-image mb-4">
+            <img src="images/research-webpage.png" alt="Research Image" class="research-image mb-4" width="2667" height="1500">
 
             <!-- Tabs Navigation -->
             <ul class="nav nav-pills flex-wrap mb-3" id="research-tabs" role="tablist">
@@ -31,7 +31,7 @@
                 <div class="tab-pane fade show active" id="topic1" role="tabpanel">
                     <p>A common thread runs through much of my work: recovering hidden structure from indirect, noisy observations — parameters, states, interaction networks, and traits that cannot be measured directly but must be inferred. I approach these as <strong>inverse problems</strong>, solved with Bayesian and probabilistic methods that return full posterior distributions rather than point estimates, making uncertainty explicit.</p>
 
-                    <p><strong>Inference of microbial interaction traits and networks:</strong> In natural ecosystems, multiple phage species coexist with their bacterial hosts in ways that are difficult to observe directly. Starting from population dynamics time series, I build hierarchical Bayesian models — using PyMC and HMC/NUTS samplers — to recover latent infection traits, interaction network structure, and trait distributions across microbial communities. A key finding is that pairwise interaction measurements systematically underestimate community-level dynamics: higher-order interactions emerge at scale, enabling coexistence that pairwise models cannot explain. This is the subject of my first-author paper in <em>The ISME Journal</em> (2026). A companion primer on Bayesian learning of microbial traits from time series is currently in review.</p>
+                    <p><strong>Inference of microbial interaction traits and networks:</strong> In natural ecosystems, multiple phage species coexist with their bacterial hosts in ways that are difficult to observe directly. Starting from population dynamics time series, I build hierarchical Bayesian models — using PyMC and HMC/NUTS samplers — to recover latent infection traits, interaction network structure, and trait distributions across microbial communities. A key finding is that pairwise interaction measurements systematically underestimate community-level dynamics: higher-order interactions emerge at scale, enabling coexistence that pairwise models cannot explain. This is the subject of my first-author paper in <em>The ISME Journal</em> (2026). A companion primer on Bayesian learning of microbial traits from time series is published in <em>Microbiology</em> (2026).</p>
 
                     <p><strong>Phage therapy and treatment optimization:</strong> Phages can be used to treat antibiotic-resistant bacterial infections. Using pharmacokinetic/pharmacodynamic (PK/PD) models and hollow-fiber infection model (HFIM) data, I apply Bayesian inference to estimate latent treatment parameters across 12 clinical datasets — informing questions like: when is combination phage-antibiotic therapy better than monotherapy, and what dosing schedule is optimal?</p>
 
@@ -40,7 +40,7 @@
 
                 <!-- TAB 2: Computer Vision & Behavioral AI -->
                 <div class="tab-pane fade" id="topic2" role="tabpanel">
-                    <p>As an AI R&amp;D intern at <strong>Elanco Animal Health</strong>, I am building a production computer-vision system to classify animal behavior from video for pharmaceutical efficacy studies — across many individuals, multiple cameras and scenes, and strongly imbalanced behavior classes.</p>
+                    <p>As an AI R&amp;D intern at <strong>Elanco Animal Health</strong>, I worked on a production computer-vision system to classify animal behavior from video for pharmaceutical efficacy studies — across many individuals, multiple cameras and scenes, and strongly imbalanced behavior classes.</p>
 
                     <p><strong>The core challenge</strong> is that raw video is high-dimensional, expensive, and noisy. The behavior labels come from human-annotated clinical protocols that are inconsistent in time format, duplicated, and misaligned with video timestamps. Before any model can run, the data must be made tractable and trustworthy.</p>
 
@@ -48,7 +48,7 @@
 
                     <p><strong>Scalable vision pipeline:</strong> With ~1 TB of video, compute choices matter. A pilot sampling study determined the minimum frame rate and resolution that preserve behavioral signal — dramatically cutting storage and GPU cost. Segmentation then crops behavior-relevant regions per frame, reducing redundant background tokens before they reach the model.</p>
 
-                    <p><strong>Probabilistic modeling:</strong> Zero-shot baselines with multimodal foundation models (Gemini) produced weak results on this specialized domain. The approach I am developing layers probabilistic structure on top of fine-tuned representations: <strong>location-conditioned priors</strong> (behaviors are not equally likely at all locations in the scene) and <strong>hidden Markov model / Viterbi decoding</strong> to enforce temporal consistency across frames. This is the same inverse-problem instinct as the phage and drone work — injecting structure the way a Bayesian would, rather than letting the model hallucinate transitions freely.</p>
+                    <p><strong>Probabilistic modeling:</strong> Zero-shot baselines with multimodal foundation models (Gemini) produced weak results on this specialized domain. The approach I developed layers probabilistic structure on top of fine-tuned representations: <strong>location-conditioned priors</strong> (behaviors are not equally likely at all locations in the scene) and <strong>hidden Markov model / Viterbi decoding</strong> to enforce temporal consistency across frames. This is the same inverse-problem instinct as the phage and drone work — injecting structure the way a Bayesian would, rather than letting the model hallucinate transitions freely.</p>
                 </div>
 
                 <!-- TAB 3: Scientific ML & Forecasting -->

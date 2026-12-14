@@ -8,6 +8,5 @@ authors: "Avijit Kundu, <strong>Raunak Dey</strong>, Shuvojit Paul, Ayan Banerje
 venue: "APS March meeting"
 links:
   Paper: https://meetings.aps.org/Meeting/MAR21/Session/S17.12
-  code: https://github.com/RaunakDey/two-point-hydrodynamics
 ---
-Formulated a novel two-point technique to probe viscoelasticity of a medium using modulated Brownian osciallators. Using two probes instead of one, creates motional resonance between the probes and provides a finer insight into medium viscoelasticity.
+Formulated a novel two-point technique to probe viscoelasticity of a medium using modulated Brownian oscillators. Using two probes instead of one, creates motional resonance between the probes and provides a finer insight into medium viscoelasticity.

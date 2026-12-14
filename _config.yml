@@ -43,7 +43,7 @@ google_analytics:
 
 # Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
 # Used for Sitemap.xml and your RSS feed
-url: "https://vsimkus.github.io/academic-jekyll/" # the base hostname & protocol for your site
+url: "https://raunakdey.github.io" # the base hostname & protocol for your site
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)
@@ -88,6 +88,7 @@ exclude:
   - LICENSE
   - README.md
   - CNAME
+  - WEBSITE_UPDATE_TASK.md
   - command.txt
   - todo.txt
   - _temp/index.html

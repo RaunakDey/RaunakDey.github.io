@@ -8,7 +8,7 @@ layout: default
     <h1>Raunak Dey</h1>
     <section class="intro-section">
       <p class="text-justify">
-        I am a Physics Ph.D. candidate at the
+        I am an incoming <strong>AI Scientist at Elanco</strong>. I completed my Ph.D. in Physics at the
         <a href="https://umdphysics.umd.edu" target="_blank">University of Maryland</a>, College Park,
         advised by <a href="https://biology.umd.edu/people/dr-joshua-weitz" target="_blank">Prof. Joshua Weitz</a>
         and mentored by <a href="https://sjbeckett.github.io" target="_blank">Dr. Stephen Beckett</a>.
@@ -19,9 +19,9 @@ layout: default
 
       <p class="text-justify mission-statement">
         I develop <strong>probabilistic and optimal methods</strong> for inference and decision-making under
-        realistic constraints, across computational biology, health AI, and physical systems. I am currently an
-        <strong>AI R&amp;D intern at Elanco</strong>, building computer-vision systems for pharmaceutical research,
-        and I maintain open-source scientific software (B<sup>2</sup>, InvODE, PHAMILY). My mission is
+        realistic constraints, across computational biology, health AI, and physical systems. As an AI R&amp;D
+        intern at Elanco, I worked on computer-vision systems for pharmaceutical research. I also maintain
+        open-source scientific software (B<sup>2</sup>, InvODE, PHAMILY). My mission is
         <em>building quantitative models for science</em>.
       </p>
     </section>
@@ -74,9 +74,9 @@ layout: default
             </div>
             <h5 class="mb-3 fw-semibold">Impact Created</h5>
             <ul class="styled-list">
-              <li><i class="bi bi-file-earmark-text-fill me-2 text-warning"></i>8 Journal &amp; Conference Papers</li>
+              <li><i class="bi bi-file-earmark-text-fill me-2 text-warning"></i>9 Journal &amp; Conference Papers</li>
               <li><i class="bi bi-lightbulb-fill me-2 text-warning"></i>1 Patent</li>
-              <li><i class="bi bi-hourglass-split me-2 text-warning"></i>3 Manuscripts in Review</li>
+              <li><i class="bi bi-hourglass-split me-2 text-warning"></i>2 Manuscripts in Review</li>
               <li><i class="bi bi-star-fill me-2 text-warning"></i>8 Awards</li>
               <li><i class="bi bi-box-seam-fill me-2 text-warning"></i>3 Open-source Tools</li>
               <li><i class="bi bi-people-fill me-2 text-warning"></i>3 Students Mentored</li>
@@ -155,20 +155,40 @@ layout: default
         #news .news-title { font-size: 1.05rem; font-weight: 700; line-height: 1.35; color: #1a1a1a; margin: 0 0 4px; transition: color .2s ease; }
         #news .news-card:hover .news-title { color: var(--news-accent, #4f70bf); }
         #news .news-desc { font-size: .9rem; line-height: 1.45; color: #666; margin: 0; }
+        /* Keep both the face and the sign in the crop */
+        #news .news-card--phd .news-thumb img { object-position: 50% 62%; }
         @media (max-width: 600px) {
           #news .news-card { flex-direction: column; }
-          #news .news-thumb { flex-basis: 150px; width: 100%; }
+          /* Phones: show photos whole, so nobody's face is cropped */
+          #news .news-thumb { flex: 0 0 auto; width: 100%; min-height: 150px; }
+          #news .news-thumb i { position: absolute; }
+          #news .news-thumb img { position: relative; height: auto; }
+          /* Tall and square photos get a 4:3 crop that keeps the faces */
+          #news .news-thumb img.news-crop { aspect-ratio: 4 / 3; object-position: 50% 0; }
+          #news .news-card--phd .news-thumb img.news-crop { object-position: 50% 56%; }
         }
       </style>
 
       <h2 class="news-title-h">News &amp; Highlights</h2>
       <div class="news-feed">
 
+        <div class="news-card news-card--phd" style="--news-accent:#e21833;">
+          <div class="news-thumb">
+            <i class="bi bi-mortarboard-fill"></i>
+            <img src="images/rdey.jpeg" width="768" height="1024" class="news-crop" alt="Raunak Dey holding a University of Maryland congratulations graduate sign" onerror="this.remove()">
+          </div>
+          <div class="news-body">
+            <div class="news-meta"><span class="news-date">2026</span><span class="news-tag">Milestone</span></div>
+            <p class="news-title">Defended my Ph.D. in Physics</p>
+            <p class="news-desc">Completed my doctorate at the University of Maryland, College Park, advised by Prof. Joshua Weitz.</p>
+          </div>
+        </div>
+
         <a class="news-card" style="--news-accent:#0072CE;" target="_blank" rel="noopener"
            href="https://www.linkedin.com/posts/raunak-d-50991214a_elanco-artificialintelligence-computervision-share-7463301353654722560-Bvo2/">
           <div class="news-thumb">
             <i class="bi bi-camera-video-fill"></i>
-            <img src="images/news/elanco.jpg" alt="Elanco AI internship" onerror="this.remove()">
+            <img src="images/news/elanco.jpg" width="878" height="900" class="news-crop" alt="Elanco AI internship" onerror="this.remove()">
           </div>
           <div class="news-body">
             <div class="news-meta"><span class="news-date">May 2026</span><span class="news-tag">Industry</span></div>
@@ -181,12 +201,12 @@ layout: default
            href="https://academic.oup.com/ismej/article/20/1/wrag041/8526250">
           <div class="news-thumb">
             <i class="bi bi-journal-text"></i>
-            <img src="images/news/ismej.jpg" alt="ISME Journal paper" onerror="this.remove()">
+            <img src="images/news/ismej.jpg" width="900" height="477" alt="ISME Journal paper" onerror="this.remove()">
           </div>
           <div class="news-body">
             <div class="news-meta"><span class="news-date">March 2026</span><span class="news-tag">Publication</span></div>
             <p class="news-title">First-author paper published in <em>The ISME Journal</em></p>
-            <p class="news-desc">&ldquo;Emergent higher-order interactions enable coexistence in phage&ndash;bacteria community dynamics.&rdquo;</p>
+            <p class="news-desc">&ldquo;Density-dependent feedback and higher-order interactions enable coexistence in phage&ndash;bacteria community dynamics.&rdquo;</p>
           </div>
         </a>
 
@@ -194,7 +214,7 @@ layout: default
            href="https://www.umiacs.umd.edu/news-events/news/umd-microbiome-fellows-cap-seven-month-program-public-health-panel">
           <div class="news-thumb">
             <i class="bi bi-mic-fill"></i>
-            <img src="images/news/microbial-matters.jpg" alt="Microbial Matters panel" onerror="this.remove()">
+            <img src="images/news/microbial-matters.jpg" width="900" height="564" alt="Microbial Matters panel" onerror="this.remove()">
           </div>
           <div class="news-body">
             <div class="news-meta"><span class="news-date">Dec 2025</span><span class="news-tag">Leadership</span></div>
@@ -207,7 +227,7 @@ layout: default
            href="https://cmns.umd.edu/news-events/news/raunak-dey-makes-physics-and-math-go-viral">
           <div class="news-thumb">
             <i class="bi bi-megaphone-fill"></i>
-            <img src="images/news/physics-viral.jpg" alt="UMD CMNS feature" onerror="this.remove()">
+            <img src="images/news/physics-viral.jpg" width="900" height="631" alt="UMD CMNS feature" onerror="this.remove()">
           </div>
           <div class="news-body">
             <div class="news-meta"><span class="news-date">Oct 2025</span><span class="news-tag">Press</span></div>
@@ -217,10 +237,10 @@ layout: default
         </a>
 
         <a class="news-card" style="--news-accent:#e53c50;" target="_blank" rel="noopener"
-           href="https://microbiome.umd.edu/2025/06/20/fellowship-program-builds-bridges-in-microbiome-sciences/">
+           href="https://www.umiacs.umd.edu/news-events/news/fellowship-program-builds-bridges-microbiome-sciences">
           <div class="news-thumb">
             <i class="bi bi-award-fill"></i>
-            <img src="images/news/fellowship.jpg" alt="Microbiome Fellowship" onerror="this.remove()">
+            <img src="images/news/fellowship.jpg" width="900" height="900" class="news-crop" alt="Microbiome Fellowship" onerror="this.remove()">
           </div>
           <div class="news-body">
             <div class="news-meta"><span class="news-date">June 2025</span><span class="news-tag">Award</span></div>
@@ -237,8 +257,8 @@ layout: default
   </div>
 
   <!-- RIGHT COLUMN -->
-  <div class="col-md-4" style="z-index:4;">
-    <img alt="profile photo" id="portrait" src="images/portrait.jpg" style="margin-top: 100px;">
+  <div class="col-md-4">
+    <img alt="profile photo" id="portrait" src="images/portrait.jpg" width="960" height="960">
     <p id="description"> Mission: Building quantitative models for science </p>
 
     <!-- ✅ Social Links moved here -->
@@ -296,6 +316,5 @@ layout: default
 {% include software.html %}
 {% include experience.html %}
 {% include awards.html %}
-{% include talks.html %}
 {% include teaching.html %}
 {% include media.html %}

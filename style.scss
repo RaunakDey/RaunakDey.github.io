@@ -14,6 +14,25 @@
 /**************/
 html {
   font-size: 1em;
+  scroll-padding-top: 4rem; /* keeps section titles clear of the sticky menu */
+}
+
+/* Collapsed menu: open over the page instead of pushing it down */
+@media (max-width: 991.98px) {
+  #navbarSupportedContent {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 0 1rem;
+    max-height: calc(100vh - 56px);
+    background-color: #f8f9fa;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  #navbarSupportedContent.show {
+    overflow-y: auto;
+  }
 }
 
 a {
@@ -309,7 +328,13 @@ span.highlight {
 #portrait {
   border-radius: 50%;
   width: 100%;
-  max-width: 100%
+  height: auto;
+  max-width: 100%;
+  margin-top: 1.5rem;
+
+  @media (min-width: 768px) {
+    margin-top: 100px;
+  }
 }
 
 .project-thumbnail-parent {
@@ -454,7 +479,7 @@ body {
 }
 
 #experience h2.section-title {
-  font-size: 2.0 rem;       /* Bigger title */
+  font-size: 2.0rem;       /* Bigger title */
   text-align: center;      /* Centered */
   margin-bottom: 40px;     /* Spacing below title */
   font-weight: 700;        /* Optional: bolder look */
@@ -534,6 +559,32 @@ body {
 .timeline-content p {
     margin: 0;
     font-size: 16px;
+}
+
+/* Phones: one column, with the line on the left */
+@media (max-width: 767.98px) {
+    .timeline {
+        width: 100%;
+    }
+
+    .timeline::before {
+        left: 0;
+        margin-left: 0;
+    }
+
+    .timeline-item,
+    .timeline-item:nth-child(even) {
+        left: 0;
+        width: 100%;
+        padding-left: 34px;
+        text-align: left;
+    }
+
+    .timeline-item::before,
+    .timeline-item:nth-child(even)::before {
+        left: -1px;
+        right: auto;
+    }
 }
 
 .bullet-list {
@@ -650,57 +701,10 @@ body {
 }
 
 
-/* Talks Section */
-#talks {
-    background-color: #ffffff;
-    padding: 50px 20px;
-    text-align: left;
-}
-
 .section-title {
     font-size: 1.75rem;
     margin-bottom: 20px;
     font-weight: bold;
-}
-
-.talk-item {
-    display: flex;
-    align-items: flex-start;
-    margin-bottom: 40px;
-    border-bottom: 1px solid #ddd;
-    padding-bottom: 20px;
-}
-
-.talk-img {
-    flex-shrink: 0;
-    margin-right: 20px;
-}
-
-.talk-img img {
-    max-width: 150px;
-    border-radius: 5px;
-}
-
-.talk-content {
-    max-width: calc(100% - 170px);
-}
-
-.talk-content h3 {
-    font-size: 1.5rem;
-    margin-bottom: 5px;
-    font-weight: bold;
-}
-
-.talk-meta {
-    font-size: 1.2rem;
-    color: #555;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-.talk-description {
-    font-size: 1rem;
-    color: #777;
 }
 
 /* Teaching Section */
@@ -719,13 +723,6 @@ body {
     font-weight: 700;        /* Optional: bolder look */
 }
 
-
-#talks h2.section-title {
-  font-size: 2.0rem;       /* Bigger title */
-  text-align: center;      /* Centered */
-  margin-bottom: 40px;     /* Spacing below title */
-  font-weight: 700;        /* Optional: bolder look */
-}
 
 #media h2.section-title {
   font-size: 2.0rem;       /* Bigger title */
@@ -749,6 +746,7 @@ body {
 }
 
 .teaching-img img {
+    height: auto;
     max-width: 150px;
     border-radius: 5px;
 }
@@ -814,20 +812,17 @@ body {
 
 /* Media Queries for Mobile Responsiveness */
 @media (max-width: 768px) {
-    .talk-item,
     .teaching-item {
         flex-direction: column; /* Stack image and text vertically */
         align-items: center; /* Center content for a more balanced look */
         text-align: center; /* Center the text */
     }
 
-    .talk-img,
     .teaching-img {
         margin-right: 0; /* Remove right margin */
         margin-bottom: 20px; /* Add space below the image */
     }
 
-    .talk-content,
     .teaching-content {
         max-width: 100%; /* Make text container full-width */
     }

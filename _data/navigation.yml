@@ -33,11 +33,6 @@
   anchor: '#awards'
   highlight: false
 
-- name: Talks
-  link: /
-  anchor: '#talks'
-  highlight: false
-
 - name: Teaching
   link: /
   anchor: '#teaching'
