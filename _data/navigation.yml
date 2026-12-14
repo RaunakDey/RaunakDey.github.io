@@ -3,22 +3,27 @@
   anchor: '#'
   highlight: true
 
+- name: Work
+  link: /
+  anchor: '#research'
+  highlight: false
+
 - name: News
   link: /
   anchor: '#news'
   highlight: false
 
-- name: Research
+- name: Press
   link: /
-  anchor: '#research'
+  anchor: '#media'
   highlight: false
 
-- name: Publications and Patents
+- name: Publications
   link: /
   anchor: '#publications'
   highlight: false
 
-- name: Software          # ← was `title`, change to `name`
+- name: Software
   link: /
   anchor: '#software'
   highlight: false
@@ -36,9 +41,4 @@
 - name: Teaching
   link: /
   anchor: '#teaching'
-  highlight: false
-
-- name: Press
-  link: /
-  anchor: '#media'
   highlight: false

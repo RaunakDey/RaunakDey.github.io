@@ -1,4 +1,5 @@
 ---
+selected: true
 title:  "Microbial Primer: Bayesian learning of traits from microbial time series data"
 date:   2026-08-10 09:26:00 +00:00
 image: /publications/images/primer.png
